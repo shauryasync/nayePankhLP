@@ -1,4 +1,5 @@
 import Navbar from "./components/layout/Navbar";
+import Hero from "./components/sections/Hero";
 
 function App() {
   return (
@@ -6,12 +7,7 @@ function App() {
       <Navbar />
 
       <main className="pt-20">
-        <section
-          id="home"
-          className="flex min-h-screen items-center justify-center"
-        >
-          <h1 className="text-4xl font-bold text-stone-700"></h1>
-        </section>
+        <Hero />
       </main>
     </div>
   );
