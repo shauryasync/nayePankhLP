@@ -1,5 +1,6 @@
 import Navbar from "./components/layout/Navbar";
 import Hero from "./components/sections/Hero";
+import Motive from "./components/sections/Motive";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
 
       <main className="pt-20">
         <Hero />
+        <Motive />
       </main>
     </div>
   );
