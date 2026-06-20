@@ -5,6 +5,8 @@ import Programs from "./components/sections/Programs";
 import ImpactStats from "./components/sections/ImpactStats";
 import Testimonials from "./components/sections/Testimonials";
 import Gallery from "./components/sections/Gallery";
+import Footer from "./components/layout/Footer";
+
 function App() {
   return (
     <div className="min-h-screen overflow-x-hidden bg-stone-50">
@@ -18,6 +20,7 @@ function App() {
         <Testimonials />
         <Gallery />
       </main>
+      <Footer />
     </div>
   );
 }
