@@ -4,6 +4,7 @@ import Motive from "./components/sections/Motive";
 import Programs from "./components/sections/Programs";
 import ImpactStats from "./components/sections/ImpactStats";
 import Testimonials from "./components/sections/Testimonials";
+import Gallery from "./components/sections/Gallery";
 function App() {
   return (
     <div className="min-h-screen overflow-x-hidden bg-stone-50">
@@ -15,6 +16,7 @@ function App() {
         <Programs />
         <ImpactStats />
         <Testimonials />
+        <Gallery />
       </main>
     </div>
   );

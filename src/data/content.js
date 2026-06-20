@@ -58,3 +58,27 @@ export const testimonials = [
     role: "Volunteer",
   },
 ];
+
+import educationImg from "../assets/gallery/education.jpg";
+import healthImg from "../assets/gallery/health.jpg";
+import foodImg from "../assets/gallery/food.jpg";
+import cleanlinessImg from "../assets/gallery/cleanliness.jpg";
+
+export const galleryImages = [
+  {
+    src: educationImg,
+    alt: "Children participating in a learning session",
+  },
+  {
+    src: healthImg,
+    alt: "Community health awareness program",
+  },
+  {
+    src: foodImg,
+    alt: "Volunteers distributing food supplies",
+  },
+  {
+    src: cleanlinessImg,
+    alt: "Community cleanliness drive",
+  },
+];
