@@ -4,3 +4,36 @@ export const navLinks = [
   { label: "Impact", href: "#impact" },
   { label: "Gallery", href: "#gallery" },
 ];
+
+import { BookOpen, HeartPulse, UtensilsCrossed, Sparkles } from "lucide-react";
+
+export const programs = [
+  {
+    icon: BookOpen,
+    title: "Education Support",
+    description:
+      "Providing learning resources, mentorship, and educational support to help children continue their studies.",
+    accent: "bg-emerald-100 text-emerald-700",
+  },
+  {
+    icon: HeartPulse,
+    title: "Health Awareness",
+    description:
+      "Organizing health camps and awareness sessions to promote physical and mental well-being.",
+    accent: "bg-sky-100 text-sky-700",
+  },
+  {
+    icon: UtensilsCrossed,
+    title: "Food Distribution",
+    description:
+      "Ensuring nutritious meals and essential food supplies reach families facing hardship.",
+    accent: "bg-amber-100 text-amber-700",
+  },
+  {
+    icon: Sparkles,
+    title: "Cleanliness Drives",
+    description:
+      "Leading community clean-up initiatives and promoting hygiene for healthier environments.",
+    accent: "bg-rose-100 text-rose-700",
+  },
+];
