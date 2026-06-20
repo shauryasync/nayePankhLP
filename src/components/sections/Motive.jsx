@@ -24,7 +24,10 @@ const items = [
 
 export default function Motive() {
   return (
-    <section id="mission" className="bg-stone-100 px-6 py-20 md:py-28">
+    <section
+      id="mission"
+      className="bg-stone-100 px-6 py-20 transition-colors duration-300 dark:bg-stone-900 md:py-28"
+    >
       <div className="mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -33,11 +36,11 @@ export default function Motive() {
           transition={{ duration: 0.6 }}
           className="mx-auto mb-14 max-w-2xl text-center"
         >
-          <h2 className="font-serif text-3xl font-bold text-stone-800 md:text-4xl">
+          <h2 className="font-serif text-3xl font-bold text-stone-800 dark:text-stone-100 md:text-4xl">
             Why We Exist
           </h2>
 
-          <p className="mt-4 text-lg text-stone-600">
+          <p className="mt-4 text-lg text-stone-600 dark:text-stone-400">
             Sustainable change begins with access, opportunity, and human
             connection.
           </p>
@@ -54,17 +57,19 @@ export default function Motive() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.15, duration: 0.5 }}
-                className="rounded-2xl bg-stone-50 p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
+                className="rounded-2xl bg-stone-50 p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md dark:bg-stone-800 dark:shadow-black/20"
               >
-                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-400">
                   <Icon size={24} />
                 </div>
 
-                <h3 className="mb-3 font-serif text-xl font-semibold text-stone-800">
+                <h3 className="mb-3 font-serif text-xl font-semibold text-stone-800 dark:text-stone-100">
                   {item.title}
                 </h3>
 
-                <p className="leading-7 text-stone-600">{item.description}</p>
+                <p className="leading-7 text-stone-600 dark:text-stone-400">
+                  {item.description}
+                </p>
               </motion.div>
             );
           })}

@@ -9,7 +9,7 @@ import Footer from "./components/layout/Footer";
 
 function App() {
   return (
-    <div className="min-h-screen overflow-x-hidden bg-stone-50">
+    <div className="min-h-screen overflow-x-hidden bg-stone-50 text-stone-800 transition-colors duration-300 dark:bg-stone-950 dark:text-stone-100">
       <Navbar />
 
       <main className="pt-20">

@@ -50,7 +50,7 @@ export default function ImpactStats() {
   return (
     <section
       id="impact"
-      className="bg-emerald-800 px-6 py-20 text-white md:py-24"
+      className="bg-emerald-800 px-6 py-20 text-white transition-colors duration-300 dark:bg-emerald-950 md:py-24"
     >
       <div className="mx-auto max-w-6xl">
         <motion.div
@@ -60,7 +60,7 @@ export default function ImpactStats() {
           transition={{ duration: 0.6 }}
           className="mx-auto mb-14 max-w-2xl text-center"
         >
-          <span className="mb-3 inline-block rounded-full bg-emerald-700 px-4 py-1 text-sm font-medium text-emerald-100">
+          <span className="mb-3 inline-block rounded-full bg-emerald-700 px-4 py-1 text-sm font-medium text-emerald-100 dark:bg-emerald-900 dark:text-emerald-200">
             Our Impact
           </span>
 
@@ -68,7 +68,7 @@ export default function ImpactStats() {
             Small Actions, Meaningful Change
           </h2>
 
-          <p className="mt-4 text-lg text-emerald-100">
+          <p className="mt-4 text-lg text-emerald-100 dark:text-emerald-200">
             Together with volunteers and communities, we continue to create
             positive change every day.
           </p>
@@ -82,13 +82,15 @@ export default function ImpactStats() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.15, duration: 0.5 }}
-              className="rounded-2xl bg-emerald-700/40 p-8"
+              className="rounded-2xl bg-emerald-700/40 p-8 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:bg-emerald-700/50 dark:bg-emerald-900/40 dark:hover:bg-emerald-900/60"
             >
               <div className="mb-2 text-4xl font-bold md:text-5xl">
                 <Counter end={stat.value} suffix={stat.suffix} />
               </div>
 
-              <p className="text-emerald-100">{stat.label}</p>
+              <p className="text-emerald-100 dark:text-emerald-200">
+                {stat.label}
+              </p>
             </motion.div>
           ))}
         </div>
