@@ -37,3 +37,24 @@ export const programs = [
     accent: "bg-rose-100 text-rose-700",
   },
 ];
+
+export const testimonials = [
+  {
+    quote:
+      "Volunteering with NayePankh showed me how small efforts can make a meaningful difference in someone's life.",
+    name: "Shaurya",
+    role: "Volunteer",
+  },
+  {
+    quote:
+      "The educational support program helped me continue my studies with confidence and hope.",
+    name: "Aryan",
+    role: "Student",
+  },
+  {
+    quote:
+      "The cleanliness drives brought our community together and inspired lasting change.",
+    name: "Isa",
+    role: "Volunteer",
+  },
+];
